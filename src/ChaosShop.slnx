@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/chaosshop/">
+    <Project Path="chaosshop/ChaosShop.Catalog.Api/ChaosShop.Catalog.Api.csproj" />
+    <Project Path="chaosshop/ChaosShop.Gateway/ChaosShop.Gateway.csproj" />
+    <Project Path="chaosshop/ChaosShop.Orders.Api/ChaosShop.Orders.Api.csproj" />
+  </Folder>
+</Solution>

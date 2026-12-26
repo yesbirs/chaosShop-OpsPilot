@@ -1,0 +1,6 @@
+@ChaosShop.Orders.Api_HostAddress = http://localhost:5293
+
+GET {{ChaosShop.Orders.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

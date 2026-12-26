@@ -1,0 +1,6 @@
+@ChaosShop.Gateway_HostAddress = http://localhost:5141
+
+GET {{ChaosShop.Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
